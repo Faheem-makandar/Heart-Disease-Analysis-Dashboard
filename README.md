@@ -1,6 +1,6 @@
 # Heart-Disease-Analysis-Dashboard
 
-❤️ Heart Disease Analysis Dashboard
+## Heart Disease Analysis Dashboard
 1. Project Title / Headline
 
 Heart Disease Clinical Analytics: Predicting Patient Survival and Risk Factors
@@ -13,15 +13,15 @@ It helps healthcare professionals and analysts identify patterns in patient demo
 
 3. Tech Stack
 
-📊 Power BI Desktop – Used for visualization and dashboard creation.
+* Power BI Desktop – Used for visualization and dashboard creation.
 
-🔄 Power Query – For data cleaning, preparation, and transformation.
+* Power Query – For data cleaning, preparation, and transformation.
 
-🧮 DAX (Data Analysis Expressions) – Created measures like Survival Rate, Total Deaths, and Average Age Survival.
+* DAX (Data Analysis Expressions) – Created measures like Survival Rate, Total Deaths, and Average Age Survival.
 
-🔗 Data Modeling – Relationships built between demographic and clinical attributes.
+* Data Modeling – Relationships built between demographic and clinical attributes.
 
-📁 CSV Dataset – Containing patient clinical records (age, serum levels, blood pressure, etc.).
+* CSV Dataset – Containing patient clinical records (age, serum levels, blood pressure, etc.).
 
 4. Key Features
 
@@ -37,19 +37,19 @@ Interactive filters to explore patient survival trends by age, gender, and condi
 
 5. Insights & Observations
 
-💓 Survival Rate: Approximately 67.9% of patients survived — showing potential for clinical improvement.
+* Survival Rate: Approximately 67.9% of patients survived — showing potential for clinical improvement.
 
-👵 Age Impact: Mortality increases significantly in patients aged 60 and above.
+* Age Impact: Mortality increases significantly in patients aged 60 and above.
 
-💉 Medical Indicators:
+* Medical Indicators:
 
 Low ejection fraction and high serum creatinine correlate strongly with death events.
 
 Anaemia and diabetes contribute to higher mortality risk.
 
-🚭 Lifestyle Factors: Smokers show a slightly lower survival rate compared to non-smokers.
+* Lifestyle Factors: Smokers show a slightly lower survival rate compared to non-smokers.
 
-🏥 Clinical Focus: Early detection and management of blood pressure and creatinine levels can improve patient outcomes.
+* Clinical Focus: Early detection and management of blood pressure and creatinine levels can improve patient outcomes.
 
 6. Workflow / Process
 
@@ -72,20 +72,28 @@ DAX Measures:
 -Dashboard Design: Combined KPIs, bar charts, and correlation visuals for clinical storytelling.
 
 7. File Structure
-📁 Heart_Disease_Analysis_PowerBI/
+Heart_Disease_Analysis_PowerBI/
+
 │
 ├── data/
+
 │   └── heart_disease_clinical_records.csv
+
 │
 ├── dashboard/
+
 │   └── Heart_Disease_Analysis.pbix
+
 │
 ├── images/
+
 │   └── heart_disease_dashboard_preview.png
+
 │
 └── README.md  (This file)
 
-8. Business / Clinical Impact
+
+9. Business / Clinical Impact
 
 -Helps identify key health metrics influencing patient survival.
 
